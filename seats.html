@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Seats</title>
+  <link rel="stylesheet" href="booking.css" />
+  <link rel="stylesheet" href="seat-view.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="page-card">
+      <span class="step-badge">Step 3</span>
+      <h1 class="page-title">Select your van seats</h1>
+      <p class="page-subtitle">Choose available seats and check your total price instantly.</p>
+
+      <div class="top-summary-strip">
+        <div><strong>Seat Price:</strong> LKR 2,500</div>
+        <div><strong>Total Amount:</strong> <span id="seatTotal">LKR 0</span></div>
+      </div>
+
+      <div id="seatViewRoot"></div>
+
+      <div class="action-row">
+        <button class="primary-btn" id="continueSummaryBtn">Continue to Summary</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="seat-view.js"></script>
+  <script src="seats-page.js"></script>
+</body>
+</html>

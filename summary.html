@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Summary</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="page-card">
+      <span class="step-badge">Step 4</span>
+      <h1 class="page-title">Travel summary</h1>
+      <p class="page-subtitle">Review all booking details before final confirmation.</p>
+
+      <div class="summary-box" id="summaryBox"></div>
+
+      <div class="action-row">
+        <button class="primary-btn" id="confirmOrderBtn">Confirm Order</button>
+        <button class="ghost-btn" id="downloadTicketBtn">Download Ticket</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="successModal">
+    <div class="modal-card">
+      <h2>Thank you!</h2>
+      <p>Your travel booking has been confirmed successfully.</p>
+      <button class="primary-btn" id="closeSuccessModalBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="summary.js"></script>
+</body>
+</html>

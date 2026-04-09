@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Order Summary</title>
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="page-card">
+      <span class="step-badge">Order Summary</span>
+      <h1 class="page-title" id="summaryTitle">Review your order</h1>
+      <p class="page-subtitle">Check your selected vehicle and confirm the booking.</p>
+
+      <div class="summary-box" id="carSummaryBox"></div>
+
+      <div class="action-row">
+        <button class="primary-btn" id="confirmVehicleOrderBtn">Confirm Order</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="vehicleSuccessModal">
+    <div class="modal-card">
+      <h2>Booking Confirmed</h2>
+      <p id="vehicleConfirmText">Your vehicle booking has been confirmed successfully.</p>
+      <button class="primary-btn" id="closeVehicleModalBtn">Close</button>
+    </div>
+  </div>
+
+  <script src="car-summary.js"></script>
+</body>
+</html>

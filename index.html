@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMS Tours Lanka - Booking System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="AMS Tours Lanka Logo" />
+        <div class="brand-text">
+          <h2>AMS Tours Lanka</h2>
+          <p>Trusted travel booking</p>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#vehicles">Our Vehicles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="tel:+94764775761" class="call-btn">+94 76 477 5761</a>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <span class="hero-badge">Professional booking experience</span>
+          <h1>Start your journey now</h1>
+          <p>
+            Book airport transport, private car rental, and wedding cars with a
+            smooth and modern booking experience.
+          </p>
+
+          <div class="hero-tags">
+            <span>Airport Transfer</span>
+            <span>Rent a Car</span>
+            <span>Wedding Cars</span>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="booking-card">
+            <div class="service-tabs">
+              <button class="service-tab active" data-service="airport-home">Airport to Home</button>
+              <button class="service-tab" data-service="home-airport">Home to Airport</button>
+              <button class="service-tab" data-service="rent-car">Rent a Car</button>
+              <button class="service-tab" data-service="wedding-car">Wedding Car</button>
+            </div>
+
+            <div class="booking-card-top">
+              <h2 id="serviceTitle">Airport to Home</h2>
+              <p id="serviceDesc">Continue to van details and seat booking flow.</p>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+              <input type="hidden" id="selectedService" value="airport-home" />
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pickupLocation">Pick up location</label>
+                  <input type="text" id="pickupLocation" placeholder="Enter pick up location" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="dropLocation">Drop location</label>
+                  <input type="text" id="dropLocation" placeholder="Enter drop location" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="pickupDateTime">Pick up date and time</label>
+                  <input type="datetime-local" id="pickupDateTime" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="customerName">Name</label>
+                  <input type="text" id="customerName" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="passengers">Number of passengers</label>
+                  <input type="number" id="passengers" min="1" max="14" value="1" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="mobileNumber">Mobile number</label>
+                  <input type="tel" id="mobileNumber" placeholder="+94 76 123 4567" required />
+                </div>
+              </div>
+
+              <button type="submit" class="book-btn">Book Now</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vehicles-section" id="vehicles">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Vehicle Fleet</h2>
+          <p>Choose from airport vans, rental cars, and wedding cars for your travel needs.</p>
+        </div>
+
+        <div class="vehicle-grid">
+          <div class="vehicle-card reveal">
+            <div class="vehicle-image">
+              <img src="assets/realvan.png" alt="AC Van 01" />
+            </div>
+            <div class="vehicle-content">
+              <h3>AC Van 01</h3>
+              <p>Airport transfer service</p>
+              <ul>
+                <li>10 passengers</li>
+                <li>AC comfort</li>
+                <li>LKR 7,500 / trip</li>
+              </ul>
+              <button class="select-btn vehicle-order-btn" data-service="airport-home" data-vehicle="AC Van 01">Select</button>
+            </div>
+          </div>
+
+          <div class="vehicle-card reveal">
+            <div class="vehicle-image">
+              <img src="assets/car-rent.png" alt="Mini Car" />
+            </div>
+            <div class="vehicle-content">
+              <h3>Mini Car</h3>
+              <p>Rent a car service</p>
+              <ul>
+                <li>3 passengers</li>
+                <li>Private use</li>
+                <li>LKR 12,000 / day</li>
+              </ul>
+              <button class="select-btn vehicle-order-btn" data-service="rent-car" data-vehicle="Mini Car">Select</button>
+            </div>
+          </div>
+
+          <div class="vehicle-card reveal">
+            <div class="vehicle-image">
+              <img src="assets/wedding-car.png" alt="Wedding Car" />
+            </div>
+            <div class="vehicle-content">
+              <h3>Wedding Car</h3>
+              <p>Luxury wedding car service</p>
+              <ul>
+                <li>Premium package</li>
+                <li>With driver</li>
+                <li>LKR 35,000 / day</li>
+              </ul>
+              <button class="select-btn vehicle-order-btn" data-service="wedding-car" data-vehicle="Wedding Car">Select</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <h2>About AMS Tours Lanka</h2>
+          <p>
+            We provide trusted airport transport, rental vehicle services, and wedding car
+            bookings with a clean and professional online booking flow.
+          </p>
+        </div>
+
+        <div class="about-cards reveal">
+          <div class="about-card">
+            <h3>24/7</h3>
+            <p>Booking support</p>
+          </div>
+          <div class="about-card">
+            <h3>Modern</h3>
+            <p>Responsive design</p>
+          </div>
+          <div class="about-card">
+            <h3>Fast</h3>
+            <p>Confirmation flow</p>
+          </div>
+          <div class="about-card">
+            <h3>PDF</h3>
+            <p>Ticket download</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-box reveal">
+        <div>
+          <h2>Contact Us</h2>
+          <p>AMS Tours Lanka (PVT) LTD</p>
+          <p>Phone: <a href="tel:+94764775761">+94 76 477 5761</a></p>
+          <p>Email: info@amstourslanka.com</p>
+        </div>
+        <a href="tel:+94764775761" class="book-btn small-btn">Call Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 AMS Tours Lanka (PVT) LTD. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
